@@ -204,6 +204,25 @@ a.media { display: block; color: var(--text); }
 .logos li:hover img { opacity: 1; }
 ul.logos { margin: 0; padding: 0; }
 
+/* award laurels: gold wreath with the award text inside */
+.laurels { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 28px; }
+.laurel { text-align: center; }
+.laurel__ring { position: relative; aspect-ratio: 1; color: #D9B877; container-type: inline-size; }
+.laurel__wreath { position: absolute; inset: 0; width: 100%; height: 100%; }
+.laurel__text { position: absolute; inset: 20% 22% 22%; margin: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.3cqw; text-align: center; line-height: 1.05; }
+.laurel__text span { display: block; }
+.laurel__text .l1 { font-size: 4.3cqw; letter-spacing: 0.32em; padding-left: 0.32em; font-weight: 600; }
+.laurel__text .l2 { font-size: 10cqw; font-weight: 800; font-stretch: 64%; letter-spacing: 0.01em; line-height: 0.95; }
+.laurel__text .l3 { font-size: 4.1cqw; letter-spacing: 0.2em; font-weight: 700; font-stretch: 90%; }
+.laurel__text .l4 { font-size: 3cqw; letter-spacing: 0.1em; font-weight: 600; font-stretch: 85%; opacity: .9; margin-top: .6cqw; }
+.laurel__for { display: block; margin-top: 12px; color: var(--muted); font-size: 14px; }
+@media (max-width: 900px) { .laurels { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; } .laurel__for { font-size: 12px; } }
+[dir="rtl"] .laurel__text .l1, [dir="rtl"] .laurel__text .l3, [dir="rtl"] .laurel__text .l4 { letter-spacing: 0; padding: 0; }
+[dir="rtl"] .laurel__text .l1 { font-size: 5cqw; }
+[dir="rtl"] .laurel__text .l2 { font-size: 8cqw; font-weight: 900; line-height: 1.15; }
+[dir="rtl"] .laurel__text .l3 { font-size: 4.5cqw; }
+[dir="rtl"] .laurel__text .l4 { font-size: 3.5cqw; }
+
 /* awards */
 .split { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 32px; }
 .split__head { grid-column: span 4; }
