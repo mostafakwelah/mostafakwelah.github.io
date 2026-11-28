@@ -225,7 +225,8 @@ ul.logos { margin: 0; padding: 0; }
 
 /* awards strip: one row of small laurels right under the hero */
 .awards-strip { padding: clamp(36px, 4.5vw, 64px) var(--pad); border-bottom: 1px solid var(--line, #262626); }
-.laurels--row { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 14px; max-width: 1240px; margin: 0 auto; }
+.laurels--row { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; max-width: 1480px; margin: 0 auto; }
+.laurels--row .laurel__ring { color: #FFFFFF; }
 .laurels--row .laurel__text { inset: 18% 17% 20%; gap: max(2px, 1.2cqw); }
 .laurels--row .laurel__text .l1 { font-size: max(6.5px, 4.6cqw); letter-spacing: 0.24em; padding-left: 0.24em; }
 .laurels--row .laurel__text .l2 { font-size: max(13px, 11cqw); }
@@ -239,7 +240,7 @@ ul.logos { margin: 0; padding: 0; }
 @media (max-width: 900px) {
   .laurels--row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; margin: 0 calc(-1 * var(--pad)); padding: 0 var(--pad) 6px; scrollbar-width: none; }
   .laurels--row::-webkit-scrollbar { display: none; }
-  .laurels--row .laurel { flex: 0 0 132px; scroll-snap-align: start; }
+  .laurels--row .laurel { flex: 0 0 150px; scroll-snap-align: start; }
 }
 
 /* awards */
